@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+token.env
+venv/
+env/
+.venv/
+
+# NOTE: data/github_projects.csv and model/*.joblib are intentionally
+# NOT ignored -- they're committed so the app runs immediately after
+# `pip install -r requirements.txt` without needing to re-fetch from
+# GitHub or retrain. Regenerate them any time with:
+#   python -m src.build_dataset && python -m src.train_model
+data/cache/
+
+.pytest_cache/
+.streamlit/
